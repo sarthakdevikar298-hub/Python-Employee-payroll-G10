@@ -1,0 +1,6 @@
+department,employee_count,total_salary_cost,average_salary,total_net_pay
+Finance,5,318000.0,63600.0,280804.0
+HR,3,200000.0,66666.67,175300.0
+IT,7,365000.0,52142.86,323420.0
+Operations,4,237000.0,59250.0,209086.0
+Sales,11,816000.0,74181.82,708548.0
